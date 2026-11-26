@@ -61,19 +61,16 @@
 \begin{center}
 {\namestyle{Skander Moalla}}
 
-\vspace*{8mm}
+\vspace*{6mm}
 
 \begin{tabular}{ l l l }
  \faEnvelope[regular]\enspace \href{mailto:skan.moalla@gmail.com}{skan.moalla@gmail.com} &
   \faGlobeAmericas\enspace \href{https://skandermoalla.com}{skandermoalla.com}  &
-  \faMapMarker \enspace Lausanne, Switzerland \\
- \faEnvelope[regular]\enspace \href{mailto:skander.moalla@epfl.ch}{skander.moalla@epfl.ch} &
- \faGithub\enspace \href{https://github.com/skandermoalla}{skandermoalla} & 
- \faMobile\enspace +41 77 259 52 15
+  \faMapMarker \enspace Lausanne, Switzerland
 \end{tabular}
 \end{center}
 
-\vspace*{2mm}
+\vspace*{-3mm}
 
 \section{EDUCATION}
 
@@ -118,6 +115,42 @@ on scalable learning from experience: plasticity for continual learning, off-pol
 \bibliographystyle{unsrt}
 \bibliography{publications}
 
+\section{RESEARCH LEADERSHIP AND INFRASTRUCTURE}
+
+{\customcvproject{\href{https://apertus-ai.org/}{Apertus -- Fully Open Models for Sovereign AI}}{July 2024 -- Present}
+  {\href{https://www.swiss-ai.org/}{Swiss AI Initiative}: a collaboration between EPFL, ETH Zurich, and CSCS.
+  \begin{itemize}
+    \item Apertus v1: Technical lead for post-training and co-lead of the post-training recipe. Developed infrastructure and offline post-training code for the 8B and 70B models on the CSCS Alps cluster with 1000+ GH200 nodes. Supervised Master's students on post-training challenges, including chat template design, model evaluation, supervised fine-tuning, multilinguality, and training data.
+    \item Apertus v2: Advisor.
+\end{itemize}
+  }
+}
+
+{\customcvproject{Point of Contact for Research Infrastructure \& Compute Platforms}{Sep 2023 -- Present}
+  {CLAIRE Lab, EPFL.
+  \begin{itemize}
+    \item Support the deployment of container-based research experiments on multiple clusters at the scale of hundreds of nodes, including Slurm HPC clusters and Run:AI (Kubernetes-based) clusters. \href{https://prickly-lip-484.notion.site/Compute-and-Storage-CLAIRE-91b4eddcc16c4a95a5ab32a83f3a8294}{(Documentation)}
+    \item Stack: Docker, Kubernetes, Run:AI, Slurm, NVIDIA Pyxis, NVIDIA Enroot, Apptainer/Singularity.
+\end{itemize}
+  }
+}
+
+\section{OPEN-SOURCE SOFTWARE}
+
+{\customcvproject{Open-source contributions}{\href{https://github.com/skandermoalla}{GitHub: skandermoalla}}
+  {\begin{itemize}
+    \item @PyTorch/RL, @DLR-RM/stable-baselines3, @Farama-Foundation/Gymnasium, @HuggingFace/TRL.
+\end{itemize}
+  }
+}
+
+{\customcvproject{\href{https://github.com/CLAIRE-Labo/python-ml-research-template}{Python Machine Learning Research Project Template}}{Sep 2022 -- Present}
+  {\begin{itemize}
+    \item Maintain a template for reproducible Python machine learning research projects deployable on various platforms including Slurm (with containers through NVIDIA Pyxis/Enroot or Apptainer) and Kubernetes clusters.
+\end{itemize}
+  }
+}
+
 \section{EXPERIENCE (CONTINUED)}
 
 {\customcventry{Mar 2021 -- Aug 2021}{Applied Research Intern}{Quincus}{Singapore (Remote)}{}
@@ -147,51 +180,20 @@ on scalable learning from experience: plasticity for continual learning, off-pol
 \end{itemize}
 }}
 
-\section{SOFTWARE}
-
-\subsection{Core stack and responsibilities}
-
-{\customcvproject{Co-lead of the \href{https://www.swiss-ai.org/}{Swiss AI} Apertus v1 post-training}{July 2024 -- Present}
-  {\begin{itemize}
-    \item Developed infrastructure and offline post-training code to train the Swiss open models Apertus 8B and 70B on the CSCS Alps cluster with 1000+ GH200 nodes.
-    \item Supervised MS students on chat templates, evaluations, supervised fine-tuning, multilinguality, and data. 
-\end{itemize}
-  }
-}
-
-{\customcvproject{Point of Contact for infrastructure \& compute platforms in the lab}{Sep 2023 -- Present}
-  {\begin{itemize}
-    \item Support the deployment of container-based research experiments on multiple clusters at the scale of hundreds of nodes, including Slurm HPC clusters and Run:AI (Kubernetes-based) clusters. \href{https://prickly-lip-484.notion.site/Compute-and-Storage-CLAIRE-91b4eddcc16c4a95a5ab32a83f3a8294}{(Documentation)}
-    \item Stack: Docker, Kubernetes, Run:AI, Slurm, NVIDIA Pyxis, NVIDIA Enroot, Apptainer/Singularity.
-\end{itemize}
-  }
-}
-
-\subsection{Open-source contributions and selected projects}
-
-{\customcvproject{Open-source contributions}{}
-  {\begin{itemize}
-    \item @PyTorch/RL, @DLR-RM/stable-baselines3, @Farama-Foundation/Gymnasium, @HuggingFace/TRL.
-\end{itemize}
-  }
-}
-
-{\customcvproject{\href{https://github.com/CLAIRE-Labo/python-ml-research-template}{Python Machine Learning Research Project Template}}{Sep 2022 -- Present}
-  {\begin{itemize}
-    \item Maintain a template for reproducible Python machine learning research projects deployable on various platforms including Slurm (with containers through NVIDIA Pyxis/Enroot or Apptainer) and Kubernetes clusters.
-\end{itemize}
-  }
-}
-
 \newpage
-\section{TEACHING}
+\section{TEACHING AND COMMUNITY SERVICE}
 
-{\customcventry{Jan 2026}{Visiting Lecturer -- Reinforcement Learning}{Université Dauphine Tunis (Université Paris Dauphine-PSL)}{Tunis, Tunisia}{}
+\subsection{University lecturing}
+
+{\customcventry{Jan 2026 \& Nov 2026}{Visiting Lecturer -- Reinforcement Learning}{Université Dauphine Tunis (Université Paris Dauphine-PSL)}{Tunis, Tunisia}{}
 {\begin{itemize}
-    \item Delivered a 24-hour course for the \href{https://tunis.dauphine.psl.eu/masters/big-data-intelligence-artificielle}{Master's in Big Data \& Artificial Intelligence (BDIA)}.
+    \item Delivered a 24-hour, 4-ECTS course for the \href{https://tunis.dauphine.psl.eu/masters/big-data-intelligence-artificielle}{Master's in Big Data \& Artificial Intelligence (BDIA)} in the 2025--2026 and 2026--2027 academic years.
     \item Covered reinforcement learning foundations and modern LLM post-training methods such as RLHF.
     % \item Integrated theoretical lectures with hands-on labs and a final project implementing a deep Actor-Critic.
 \end{itemize}}}
+
+\subsection{Teaching assistance, supervision, and coaching}
+
 {\customcventry{Jul 2024}{
 \href{https://github.com/LauzHack/deep-learning-bootcamp/tree/summer24}{LauzHack Deep Learning Bootcamp} Instructor (Deep Reinforcement Learning) }{EPFL}{Lausanne, Switzerland}{}
 {\begin{itemize}
@@ -208,6 +210,21 @@ on scalable learning from experience: plasticity for continual learning, off-pol
 {\begin{itemize}
   \item Designed material for Olympiad problem-solving and trained national team members for the Mediterranean Mathematical Olympiad (MYMC 2018) and the International Mathematical Olympiad (IMO 2020).
 \end{itemize}}}
+
+\subsection{Reviewing}
+
+NeurIPS 2026 (\textbf{Top Reviewer}), ICML 2025, ICLR 2025, NeurIPS 2024, ICLR 2023.
+
+\subsection{Selected talks}
+
+{\customcvproject{ETH Zurich}{Nov 2026}
+{\href{https://odi.inf.ethz.ch/}{Optimization and Decision Intelligence (ODI) Group}, Prof. Niao He.}}
+{\customcvproject{Inria Paris}{Nov 2026}
+{\href{https://www.di.ens.fr/sierra/}{SIERRA research team} (Inria / École normale supérieure / CNRS). Invited by Pierre Marion.}}
+{\customcvproject{Meta FAIR, Paris}{Nov 2026}{}}
+{\customcvproject{\href{https://pluralis.ai/}{Pluralis}}{Oct 2026}{}}
+{\customcvproject{Google DeepMind, Paris}{Aug 2025}
+{\href{https://deepmind.google/models/gemma/}{Gemma team}.}}
 
 \section{SOFTWARE - CLASS PROJECTS}
 
@@ -228,6 +245,7 @@ on scalable learning from experience: plasticity for continual learning, off-pol
   }
 } 
 
+\newpage
 {\customcvproject{TOP5 Basketball Team Manager - C++ Project}{Nov 2018 -- Jan 2019}
   {\begin{itemize}
     \item Managed a team of 9 students / Led the Game Engine team / Maintained the Git repository.
